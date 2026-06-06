@@ -1,0 +1,26 @@
+{
+  "name": "sbj-otp-netlify-portal",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "netlify dev",
+    "vite": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview",
+    "zip": "cd .. && zip -r sbj-otp-netlify-portal.zip sbj-otp-netlify -x 'sbj-otp-netlify/node_modules/*' 'sbj-otp-netlify/dist/*'"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "latest",
+    "vite": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "mailparser": "latest",
+    "node-imap": "latest",
+    "jsonwebtoken": "latest",
+    "cookie": "latest"
+  },
+  "devDependencies": {
+    "netlify-cli": "latest"
+  }
+}
